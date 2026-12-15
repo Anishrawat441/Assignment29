@@ -50,7 +50,7 @@ def get_answer(question, model_type):
     elif model_type == "Ollama":
 
         llm = ChatOllama(
-            model="llama3.2:latest ",
+            model="llama3 ",
             temperature=0.7
         )
 
